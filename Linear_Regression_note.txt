@@ -1,0 +1,19 @@
+Linear Regression
+Hypothesis h_x = theta_0 + theta_1 * x
+Cost function: J(theta_0, theta_1) = (1 / (2m))*sum((h_theta_x{i} - y{i})^2)
+m 为样本数 m * n 矩阵的m num_row i样本index
+
+Minmum the cost is the goal
+
+
+Gradient Descent(来找出哪个theta0 theta1 的cost function 最小）loop until convergence
+1次求导
+partial_J(theta0) = (1/m) * sum(h_x{i} - y{i})
+partial_J(theta1) = (1/m) * sum((h_x{i} - y{i})* theta1{i})
+
+
+Algorithms
+gradient descent
+Conjugate gradient
+BFGS
+L-BFGS
